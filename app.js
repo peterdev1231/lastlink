@@ -74,7 +74,6 @@ const questions = [
       { label: "Talvez, se não for muito caro." },
       {
         label: "Não, procuro uma maneira de comprar sem testes.",
-        note: "Flag de lead ruim",
         flag: "lead-ruim",
       },
     ],
