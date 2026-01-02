@@ -27,9 +27,9 @@ const scoreValue = document.getElementById("score-value");
 const vslButton = document.getElementById("vsl-btn");
 const vslPlayer = document.getElementById("vsl-player");
 
-const VSL_PLAYER_ID = "vid-694e1202f757812677c59848";
+const VSL_PLAYER_ID = "vid-69571c15cfe852327376e6fc";
 const VSL_SCRIPT_SRC =
-  "https://scripts.converteai.net/9da6502c-2ff7-43c7-a09a-c40c67b8d9b9/players/694e1202f757812677c59848/v4/player.js";
+  "https://scripts.converteai.net/161f22ad-fc70-47cb-9422-9620923e0511/players/69571c15cfe852327376e6fc/v4/player.js";
 let vslLoaded = false;
 
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -350,7 +350,7 @@ function revealVsl() {
   vslButton.disabled = true;
 
   if (!vslLoaded && vslPlayer) {
-    vslPlayer.innerHTML = `<vturb-smartplayer id="${VSL_PLAYER_ID}" style="display:block;margin:0 auto;width:100%;"></vturb-smartplayer>`;
+    vslPlayer.innerHTML = `<vturb-smartplayer id="${VSL_PLAYER_ID}" style="display: block; margin: 0 auto; width: 100%; "></vturb-smartplayer>`;
     const script = document.createElement("script");
     script.src = VSL_SCRIPT_SRC;
     script.async = true;
