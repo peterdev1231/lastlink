@@ -27,9 +27,9 @@ const scoreValue = document.getElementById("score-value");
 const vslButton = document.getElementById("vsl-btn");
 const vslPlayer = document.getElementById("vsl-player");
 
-const VSL_PLAYER_ID = "vid-695730eebfcaaae23ccb883f";
+const VSL_PLAYER_ID = "vid-695d77bfbabb3c836809cf22";
 const VSL_SCRIPT_SRC =
-  "https://scripts.converteai.net/161f22ad-fc70-47cb-9422-9620923e0511/players/695730eebfcaaae23ccb883f/v4/player.js";
+  "https://scripts.converteai.net/161f22ad-fc70-47cb-9422-9620923e0511/players/695d77bfbabb3c836809cf22/v4/player.js";
 let vslLoaded = false;
 
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
